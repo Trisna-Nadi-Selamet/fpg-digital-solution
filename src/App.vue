@@ -578,6 +578,7 @@ const scrollTo = (id) => {
           <a :href="`https://wa.me/${whatsappNumber}`" target="_blank" rel="noreferrer">WhatsApp</a>
           <a href="gmail:nadi.selamet@gmail.com">nadi.selamet@gmail.com</a>
           <span>Indonesia</span>
+          <span>0812-9438-8977</span>
         </div>
         <div>
           <h4>Social & Marketplace</h4>
