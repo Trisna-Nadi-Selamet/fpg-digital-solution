@@ -307,7 +307,7 @@ const scrollTo = (id) => {
     <header class="navbar">
       <div class="container nav-inner">
         <button class="brand" @click="scrollTo('home')" aria-label="FPG Digital Solution">
-          <img :src="logo" alt="FPG Digital Solution" style="width: 120px; height: auto" />
+          <img :src="logo" alt="FPG Digital Solution" style="width: 100px; height: : 50px" />
         </button>
 
         <button class="menu-toggle" @click="menuOpen = !menuOpen" aria-label="Buka menu"><span></span><span></span><span></span></button>
@@ -339,7 +339,7 @@ const scrollTo = (id) => {
               <div><strong>Custom</strong><small>Sesuai kebutuhan</small></div>
               <div><strong>Responsive</strong><small>Mobile & Desktop</small></div>
               <div><strong>Support</strong><small>Setelah launching</small></div>
-              <div><strong>Maintenance</strong><small>Satu Bulan</small></div>
+              <div><strong>Free Maintenance</strong><small>Tiga Bulan Setelah launching</small></div>
             </div>
           </div>
 
@@ -540,7 +540,10 @@ const scrollTo = (id) => {
                 <b>03</b><span><strong>Komunikasi langsung</strong><small>Konsultasi mudah melalui WhatsApp.</small></span>
               </div>
               <div>
-                <b>04</b><span><strong>Harga Terjangkau</strong><small>Bisa dikomunikasikan</small></span>
+                <b>04</b><span><strong>Harga Terjangkau</strong><small>Bisa dikomunikasikan melalui WhatsApp dan email</small></span>
+              </div>
+              <div>
+                <b>05</b><span><strong>Free Maintenance</strong><small>Free Maintenance Tiga Bulan Setelah launching</small></span>
               </div>
             </div>
           </div>
@@ -586,6 +589,7 @@ const scrollTo = (id) => {
           <a href="#" @click.prevent>TikTok</a>
           <a href="#" @click.prevent>Facebook</a>
           <a href="#" @click.prevent>Shopee</a>
+          <a href="#" @click.prevent>Youtube</a>
         </div>
       </div>
       <div class="container footer-bottom">
