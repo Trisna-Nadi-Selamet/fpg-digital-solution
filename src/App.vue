@@ -162,11 +162,13 @@ const services = [
   },
 
   {
-    title: 'Sistem Organisasi',
+    title: 'Sistem Pendaftaran Lomba',
     category: 'Organisasi',
-    description: 'Website dan sistem informasi untuk Karang Taruna, komunitas dan organisasi.',
-    price: 'Mulai Rp1JT',
-    tags: ['Data', 'Informasi', 'Admin'],
+    description: 'Website sistem pendaftaran lomba 17 Agustus untuk masyarakat.',
+    price: 'Mulai Rp.150.000,',
+    demoUrl: 'https://lomba.fpg-digital-solution.my.id',
+    orderUrl: 'https://wa.me/6281294388977',
+    tags: ['Data', 'Informasi', 'Admin', 'Peserta'],
     accent: 'orange',
   },
 
@@ -307,7 +309,7 @@ const scrollTo = (id) => {
     <header class="navbar">
       <div class="container nav-inner">
         <button class="brand" @click="scrollTo('home')" aria-label="FPG Digital Solution">
-          <img :src="logo" alt="FPG Digital Solution" style="width: 100px; height: : 50px" />
+          <img :src="logo" alt="FPG Digital Solution" style="width: 120px; height: 60px" />
         </button>
 
         <button class="menu-toggle" @click="menuOpen = !menuOpen" aria-label="Buka menu"><span></span><span></span><span></span></button>
@@ -452,7 +454,8 @@ const scrollTo = (id) => {
                 </strong>
 
                 <div class="card-actions">
-                  <a :href="demoUrl(item.title)" target="_blank" rel="noreferrer" class="demo"> Demo ↗ </a>
+                  <!-- <a :href="demoUrl(item.title)" target="_blank" rel="noreferrer" class="demo"> Demo ↗ </a> -->
+                  <a :href="item.demoUrl" target="_blank" rel="noopener noreferrer" class="demo"> Demo ↗ </a>
 
                   <a :href="orderUrl(item.title)" target="_blank" rel="noreferrer" class="order"> Order → </a>
                 </div>
